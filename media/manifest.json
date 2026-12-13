@@ -346,50 +346,6 @@
       "publicationApproved": "2026-11-10"
     },
     {
-      "file": "group-styled.jpg",
-      "source": "wp-content/uploads/2026/01/uvod-9.png",
-      "sourceSha256": "8a48d61d2de4c113d8608d71d3b896ba41a334b51046f27b82c36037bb835f56",
-      "width": 1400,
-      "height": 1050,
-      "bytes": 203032,
-      "sha256": "80479866935dc7b3c6aee8d875ba721ab41882ef181753cb8798ed599adfcc0a",
-      "usage": "Shared Home/About group photograph: AI-assisted edge cleanup and dark forest-green background replacement",
-      "locales": [
-        "cs",
-        "en"
-      ],
-      "rights": "user-approved-public-prototype",
-      "approved": "2026-11-10",
-      "approvalNote": "User explicitly confirmed public use of this edited group photograph in the separate public prototype repository and on GitHub Pages on 2026-11-10.",
-      "author": null,
-      "license": null,
-      "provenance": "Derived from existing group.png and original inventory-verified uvod-9.png; background edited with built-in image_gen, not an unmodified archive photo",
-      "processing": "AI-assisted background replacement and edge cleanup; JPEG resize without cropping, quality 85, no source metadata",
-      "publicationApproved": "2026-11-10"
-    },
-    {
-      "file": "group-styled-640.jpg",
-      "source": "wp-content/uploads/2026/01/uvod-9.png",
-      "sourceSha256": "8a48d61d2de4c113d8608d71d3b896ba41a334b51046f27b82c36037bb835f56",
-      "width": 640,
-      "height": 480,
-      "bytes": 58603,
-      "sha256": "bfc71521c314ec5605cb2df7d2828639dad0a5f21007987ba9b1e2fd5b4d9985",
-      "usage": "Shared Home/About group photograph: AI-assisted edge cleanup and dark forest-green background replacement",
-      "locales": [
-        "cs",
-        "en"
-      ],
-      "rights": "user-approved-public-prototype",
-      "approved": "2026-11-10",
-      "approvalNote": "User explicitly confirmed public use of this edited group photograph in the separate public prototype repository and on GitHub Pages on 2026-11-10.",
-      "author": null,
-      "license": null,
-      "provenance": "Derived from existing group.png and original inventory-verified uvod-9.png; background edited with built-in image_gen, not an unmodified archive photo",
-      "processing": "AI-assisted background replacement and edge cleanup; JPEG resize without cropping, quality 85, no source metadata",
-      "publicationApproved": "2026-11-10"
-    },
-    {
       "file": "legacy/5224d357df069aebaa733c98-full.jpg",
       "width": 300,
       "height": 374,
@@ -2281,6 +2237,26 @@
       "approved": "2026-11-12",
       "processing": "Uploaded metadata-free JPEG retained; oval and zoom applied with CSS; no face retouching",
       "publicationApproved": "2026-11-12"
+    },
+    {
+      "file": "group-original.jpg",
+      "source": "user-supplied/bb99970a-f2a0-4af5-b00e-efca9a06a56b.jpg",
+      "sourceSha256": "d8d6de21a1573640908177883b31317870e85151494a19b43a0df0b6a37a90d2",
+      "width": 800,
+      "height": 600,
+      "bytes": 145741,
+      "sha256": "d8d6de21a1573640908177883b31317870e85151494a19b43a0df0b6a37a90d2",
+      "usage": "Original group photograph on home and about pages",
+      "locales": [
+        "cs",
+        "en"
+      ],
+      "rights": "user-approved-public-prototype",
+      "author": null,
+      "license": null,
+      "provenance": "Original photograph supplied by the user on 2026-12-13 with an explicit request to publish unchanged",
+      "processing": "None; byte-for-byte copy of the supplied original",
+      "publicationApproved": "2026-12-13"
     },
     {
       "file": "gallery/9b1e0dd6559d6277768442c6-full.jpg",
@@ -4773,8 +4749,6 @@
     "member-pasik.png",
     "member-karel.png",
     "member-josef.png",
-    "group-styled.jpg",
-    "group-styled-640.jpg",
     "legacy/5224d357df069aebaa733c98-full.jpg",
     "legacy/5224d357df069aebaa733c98-thumb.jpg",
     "legacy/ea4fc45359fc615e91cb0622-full.jpg",
@@ -4901,6 +4875,7 @@
     "legacy/2c474bf4048c61836fb3f1d6-full.jpg",
     "legacy/2c474bf4048c61836fb3f1d6-thumb.jpg",
     "member-honza-review.jpg",
+    "group-original.jpg",
     "gallery/9b1e0dd6559d6277768442c6-full.jpg",
     "gallery/9b1e0dd6559d6277768442c6-thumb.jpg",
     "gallery/d683fb70fb71b37782edc306-full.jpg",
